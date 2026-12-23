@@ -1,6 +1,6 @@
 # SVG maps of 55 countries, with ISO codes
 
-A world map and maps of states, provinces, regions or counties in 55 countries. Every region is its own `<path>` with its ISO 3166-2 code as the `id` and its name as the `<title>`. (US states use the postal code: `TX`, not `US-TX`.) Public domain, no credit needed.
+A world map and maps of states, provinces, regions or counties in 55 countries. Every region is its own `<path>` with its ISO 3166-2 code as the `id` and its name as the `<title>`. (US states use the postal code, `TX`; only their CSV file has the full ISO code, `US-TX`.) Public domain, no credit needed.
 
 ![US states with labels](svg-labeled/us-states.svg)
 
