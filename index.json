@@ -1,0 +1,282 @@
+[
+ {
+  "slug": "argentina-provinces",
+  "label": "Argentina – provinces",
+  "regions": 24
+ },
+ {
+  "slug": "armenia-provinces",
+  "label": "Armenia – provinces",
+  "regions": 11
+ },
+ {
+  "slug": "australia-states",
+  "label": "Australia – states",
+  "regions": 8
+ },
+ {
+  "slug": "austria-states",
+  "label": "Austria – states",
+  "regions": 9
+ },
+ {
+  "slug": "belgium-provinces",
+  "label": "Belgium – provinces",
+  "regions": 11
+ },
+ {
+  "slug": "brazil-states",
+  "label": "Brazil – states",
+  "regions": 27
+ },
+ {
+  "slug": "bulgaria-provinces",
+  "label": "Bulgaria – provinces",
+  "regions": 28
+ },
+ {
+  "slug": "canada-provinces",
+  "label": "Canada – provinces",
+  "regions": 13
+ },
+ {
+  "slug": "chile-regions",
+  "label": "Chile – regions",
+  "regions": 16
+ },
+ {
+  "slug": "colombia-departments",
+  "label": "Colombia – departments",
+  "regions": 32
+ },
+ {
+  "slug": "costa-rica-provinces",
+  "label": "Costa Rica – provinces",
+  "regions": 7
+ },
+ {
+  "slug": "czechia-regions",
+  "label": "Czechia – regions",
+  "regions": 14
+ },
+ {
+  "slug": "denmark-regions",
+  "label": "Denmark – regions",
+  "regions": 5
+ },
+ {
+  "slug": "dominican-republic-provinces",
+  "label": "Dominican Republic – provinces",
+  "regions": 32
+ },
+ {
+  "slug": "ecuador-provinces",
+  "label": "Ecuador – provinces",
+  "regions": 23
+ },
+ {
+  "slug": "egypt-governorates",
+  "label": "Egypt – governorates",
+  "regions": 27
+ },
+ {
+  "slug": "estonia-counties",
+  "label": "Estonia – counties",
+  "regions": 15
+ },
+ {
+  "slug": "finland-regions",
+  "label": "Finland – regions",
+  "regions": 18
+ },
+ {
+  "slug": "france-departments",
+  "label": "France – departments",
+  "regions": 96
+ },
+ {
+  "slug": "georgia-regions",
+  "label": "Georgia – regions",
+  "regions": 12
+ },
+ {
+  "slug": "germany-states",
+  "label": "Germany – states",
+  "regions": 16
+ },
+ {
+  "slug": "greece-regions",
+  "label": "Greece – regions",
+  "regions": 14
+ },
+ {
+  "slug": "guatemala-departments",
+  "label": "Guatemala – departments",
+  "regions": 22
+ },
+ {
+  "slug": "india-states",
+  "label": "India – states",
+  "regions": 36
+ },
+ {
+  "slug": "ireland-counties",
+  "label": "Ireland – counties",
+  "regions": 26
+ },
+ {
+  "slug": "italy-provinces",
+  "label": "Italy – provinces",
+  "regions": 110
+ },
+ {
+  "slug": "japan-prefectures",
+  "label": "Japan – prefectures",
+  "regions": 47
+ },
+ {
+  "slug": "jordan-governorates",
+  "label": "Jordan – governorates",
+  "regions": 12
+ },
+ {
+  "slug": "lithuania-counties",
+  "label": "Lithuania – counties",
+  "regions": 10
+ },
+ {
+  "slug": "malaysia-states",
+  "label": "Malaysia – states",
+  "regions": 16
+ },
+ {
+  "slug": "mexico-states",
+  "label": "Mexico – states",
+  "regions": 32
+ },
+ {
+  "slug": "netherlands-provinces",
+  "label": "Netherlands – provinces",
+  "regions": 12
+ },
+ {
+  "slug": "new-zealand-regions",
+  "label": "New Zealand – regions",
+  "regions": 16
+ },
+ {
+  "slug": "nigeria-states",
+  "label": "Nigeria – states",
+  "regions": 37
+ },
+ {
+  "slug": "norway-counties",
+  "label": "Norway – counties",
+  "regions": 11
+ },
+ {
+  "slug": "peru-departments",
+  "label": "Peru – departments",
+  "regions": 26
+ },
+ {
+  "slug": "philippines-provinces",
+  "label": "Philippines – provinces",
+  "regions": 80
+ },
+ {
+  "slug": "poland-voivodeships",
+  "label": "Poland – voivodeships",
+  "regions": 16
+ },
+ {
+  "slug": "portugal-districts",
+  "label": "Portugal – districts",
+  "regions": 20
+ },
+ {
+  "slug": "romania-counties",
+  "label": "Romania – counties",
+  "regions": 42
+ },
+ {
+  "slug": "saudi-arabia-regions",
+  "label": "Saudi Arabia – regions",
+  "regions": 13
+ },
+ {
+  "slug": "slovakia-regions",
+  "label": "Slovakia – regions",
+  "regions": 8
+ },
+ {
+  "slug": "south-africa-provinces",
+  "label": "South Africa – provinces",
+  "regions": 9
+ },
+ {
+  "slug": "south-korea-provinces",
+  "label": "South Korea – provinces",
+  "regions": 17
+ },
+ {
+  "slug": "spain-provinces",
+  "label": "Spain – provinces",
+  "regions": 52
+ },
+ {
+  "slug": "sweden-counties",
+  "label": "Sweden – counties",
+  "regions": 21
+ },
+ {
+  "slug": "switzerland-cantons",
+  "label": "Switzerland – cantons",
+  "regions": 26
+ },
+ {
+  "slug": "thailand-provinces",
+  "label": "Thailand – provinces",
+  "regions": 77
+ },
+ {
+  "slug": "turkey-provinces",
+  "label": "Turkey – provinces",
+  "regions": 81
+ },
+ {
+  "slug": "uae-emirates",
+  "label": "United Arab Emirates – emirates",
+  "regions": 7
+ },
+ {
+  "slug": "ukraine-regions",
+  "label": "Ukraine – regions",
+  "regions": 27
+ },
+ {
+  "slug": "uruguay-departments",
+  "label": "Uruguay – departments",
+  "regions": 19
+ },
+ {
+  "slug": "us-states",
+  "label": "United States – states",
+  "regions": 51
+ },
+ {
+  "slug": "uzbekistan-regions",
+  "label": "Uzbekistan – regions",
+  "regions": 14
+ },
+ {
+  "slug": "vietnam-provinces",
+  "label": "Vietnam – provinces",
+  "regions": 34
+ },
+ {
+  "slug": "world-countries",
+  "label": "World – countries",
+  "regions": 236
+ }
+]
