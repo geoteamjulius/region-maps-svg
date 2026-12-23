@@ -9,7 +9,7 @@ A world map and maps of states, provinces, regions or counties in 55 countries. 
 Straight from a CDN:
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/geoteamjulius/region-maps-svg@1/svg-labeled/us-states.svg" alt="US states">
+<img src="https://cdn.jsdelivr.net/gh/geoteamjulius/region-maps-svg@v1.0.0/svg-labeled/us-states.svg" alt="US states">
 ```
 
 Color regions with your own data:
@@ -18,7 +18,7 @@ Color regions with your own data:
 <div id="map"></div>
 <script type="module">
 const sales = { "DE-BY": "#1b64be", "DE-BE": "#8fc1f3" };
-const url = "https://cdn.jsdelivr.net/gh/geoteamjulius/region-maps-svg@1/svg/germany-states.svg";
+const url = "https://cdn.jsdelivr.net/gh/geoteamjulius/region-maps-svg@v1.0.0/svg/germany-states.svg";
 document.querySelector("#map").innerHTML = await (await fetch(url)).text();
 for (const [id, color] of Object.entries(sales)) document.getElementById(id).setAttribute("fill", color);
 </script>
