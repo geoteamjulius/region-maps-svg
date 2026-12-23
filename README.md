@@ -95,7 +95,9 @@ No code: the [clickable map generator](https://geoteamjulius.github.io/clickable
 
 - Borders are simplified for illustration, not for measuring, and are not a statement about disputed areas.
 - US states come from the US Census Bureau, everything else from [Natural Earth](https://www.naturalearthdata.com/). Names and codes were checked against ISO 3166-2 and corrected where Natural Earth is out of date.
-- Known gaps: Norway shows the 11 counties of 2020–2023, Sardinia its eight provinces of 2005–2016 (four have no current ISO code). `XK` for Kosovo is a user-assigned code. Dinagat Islands, Davao Occidental and the two parts of Maguindanao are not separate in the Philippines. Åland, Galápagos and San Andrés are missing.
+- Norway shows the 11 counties of 2020–2023, and Sardinia its eight provinces of 2005–2016.
+- Six ids are not current ISO codes: `IT-CI`, `IT-OG`, `IT-OT` and `IT-VS` in Sardinia, `PH-MAG` (Maguindanao, split in 2022) and `XK` (Kosovo, a user-assigned code).
+- Not drawn separately in the Philippines: Dinagat Islands and Davao Occidental. Missing: Åland, Galápagos, San Andrés and the French overseas departments, and on the world map Antarctica, Gibraltar, Svalbard and a few small territories.
 - Found a mistake? Open an issue.
 
 `node tools/test.mjs` checks that all files of a map agree. Written with the help of AI by [MB Geoteam](https://geoteamjulius.github.io/).
