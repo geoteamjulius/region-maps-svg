@@ -24,6 +24,15 @@ for (const [id, color] of Object.entries(sales)) document.getElementById(id).set
 </script>
 ```
 
+With npm (`npm install region-maps-svg`), in Vite, webpack or Next.js:
+
+```js
+import germany from "region-maps-svg/json/germany-states.json";
+// germany.locations: [{ id: "DE-SN", name: "Sachsen", path: "M…" }, …]
+```
+
+In plain Node.js add `with { type: "json" }` to the import.
+
 The files in `json/` have the shape `{ label, viewBox, locations: [{ id, name, path }] }`, the same fields as the `@svg-maps` packages, so components made for those can read them. [`index.json`](index.json) lists all maps.
 
 No code: the [clickable map generator](https://geoteam.app/clickable-map/) turns any of these maps into HTML where each region links to a page. PNG files are on the [map pages](https://geoteam.app/maps/).

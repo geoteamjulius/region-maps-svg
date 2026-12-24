@@ -1,0 +1,23 @@
+{
+  "name": "region-maps-svg",
+  "version": "1.0.1",
+  "description": "SVG maps of states, provinces, regions and counties in 55 countries plus a world map, with ISO 3166-2 codes. Also as JSON paths and CSV. Public domain.",
+  "keywords": ["svg", "map", "maps", "svg-maps", "world map", "us states", "provinces", "regions", "iso-3166-2", "choropleth", "geography"],
+  "homepage": "https://geoteam.app/maps/",
+  "repository": { "type": "git", "url": "git+https://github.com/geoteamjulius/region-maps-svg.git" },
+  "bugs": "https://github.com/geoteamjulius/region-maps-svg/issues",
+  "license": "CC0-1.0",
+  "author": "MB Geoteam (https://geoteam.app/)",
+  "type": "module",
+  "exports": {
+    ".": "./index.json",
+    "./index.json": "./index.json",
+    "./json/*": "./json/*",
+    "./svg/*": "./svg/*",
+    "./svg-labeled/*": "./svg-labeled/*",
+    "./csv/*": "./csv/*",
+    "./package.json": "./package.json"
+  },
+  "files": ["svg", "svg-labeled", "json", "csv", "index.json"],
+  "scripts": { "test": "node tools/test.mjs", "prepublishOnly": "node tools/test.mjs" }
+}
