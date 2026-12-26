@@ -98,6 +98,7 @@ No code: the [clickable map generator](https://geoteam.app/clickable-map/) turns
 - Norway shows the 11 counties of 2020–2023, because ISO 3166-2 had no codes yet for the 15 counties of 2024 when we checked (2026 lists), and Oslo is drawn larger than it is. Sardinia shows its eight provinces of 2005–2016.
 - Six ids are not current ISO codes: `IT-CI`, `IT-OG`, `IT-OT` and `IT-VS` in Sardinia, `PH-MAG` (Maguindanao, split in 2022) and `XK` (Kosovo, a user-assigned code).
 - Not drawn separately in the Philippines: Dinagat Islands and Davao Occidental. Missing: Åland, Galápagos, San Andrés and the French overseas departments, and on the world map Antarctica, Gibraltar, Svalbard and a few small territories.
+- Postal codes: [US 3-digit ZIP code areas](https://github.com/geoteamjulius/us-zip3-geojson) and [UK postcode areas and districts](https://github.com/geoteamjulius/uk-postcode-geojson) as GeoJSON, SVG and CSV.
 - Found a mistake? Open an issue.
 
 `node tools/test.mjs` checks that all files of a map agree. Written with the help of AI by [MB Geoteam](https://geoteam.app/).
